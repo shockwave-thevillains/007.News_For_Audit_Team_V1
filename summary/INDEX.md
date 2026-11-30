@@ -1,11 +1,12 @@
 # 📚 Arsip Weekly News Digest — Tim Audit
 
-Total **12** digest · diperbarui 2026-11-23
+Total **13** digest · diperbarui 2026-11-30
 
 ## November 2026
 
 | Tanggal | Periode liputan | Ringkasan |
 |---|---|---|
+| [2026-11-30](2026/11/2026-11-30.md) | 23 – 30 November 2026 | **OPEC+ gagal menyepakati kuota produksi 2027 dan menunda keputusannya ke Juni 2027** . Irak menilai penilaian kapasitasnya terlalu rendah dan dilaporkan mengancam keluar dari OPEC+ . Variabel pasokan |
 | [2026-11-23](2026/11/2026-11-23.md) | 16 – 23 November 2026 | **Upah minimum 2027 akhirnya ditetapkan, dan sebarannya ekstrem.** Bali naik **42,15%** menjadi Rp4.559.287 lewat Keputusan Gubernur Nomor 995/03-M/HK/2026 , sementara Jakarta naik 7,1% . Selisih lebi |
 | [2026-11-16](2026/11/2026-11-16.md) | 9 – 16 November 2026 | **ICP Oktober ditetapkan US$117,24 per barel** — tertinggi tahun ini dan **US$13–19 di atas proyeksi pemerintah sendiri** . Diumumkan 11 November, tepat ketika Brent justru diperdagangkan di sekitar U |
 | [2026-11-09](2026/11/2026-11-09.md) | 2 – 9 November 2026 | **Harga minyak jatuh 13–16% dalam sepekan** dan Brent keluar dari level US$100 untuk pertama kali sejak awal Oktober, dipicu hasil pemilu sela Amerika Serikat yang membuat pasar berharap konflik Iran  |
