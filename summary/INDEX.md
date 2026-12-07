@@ -1,6 +1,12 @@
 # 📚 Arsip Weekly News Digest — Tim Audit
 
-Total **13** digest · diperbarui 2026-11-30
+Total **14** digest · diperbarui 2026-12-07
+
+## Desember 2026
+
+| Tanggal | Periode liputan | Ringkasan |
+|---|---|---|
+| [2026-12-07](2026/12/2026-12-07.md) | 30 November – 7 Desember 2026 | **Transfer data pribadi ke luar negeri berjalan tanpa jalur resmi yang lengkap.** Karena lembaga pengawas PDP belum ada, Indonesia belum punya daftar negara yang dianggap setara, sehingga jalur pertam |
 
 ## November 2026
 
