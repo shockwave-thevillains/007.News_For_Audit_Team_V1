@@ -140,7 +140,9 @@ bila minggu itu ada isu ramai yang hanya terbaca sepotong.
   temuan" diganti "ini persoalan yang perlu diangkat", karena digest bukan
   hasil pengujian.
 - Satu emoji kecil per heading. Tabel untuk data angka.
-- Panjang ideal keseluruhan **1.800–2.800 kata**.
+- Panjang ideal keseluruhan **2.500–3.600 kata**, dihitung dari badan tulisan
+  (tidak termasuk daftar `## 📚 Sumber`). Kalau minggu itu sepi, tulis lebih
+  pendek — batas ini plafon, bukan target yang harus dikejar.
 
 ---
 
