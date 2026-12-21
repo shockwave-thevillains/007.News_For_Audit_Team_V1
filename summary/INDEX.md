@@ -1,11 +1,12 @@
 # 📚 Arsip Weekly News Digest — Tim Audit
 
-Total **15** digest · diperbarui 2026-12-14
+Total **16** digest · diperbarui 2026-12-21
 
 ## Desember 2026
 
 | Tanggal | Periode liputan | Ringkasan |
 |---|---|---|
+| [2026-12-21](2026/12/2026-12-21.md) | 14 – 21 Desember 2026 | **Sebuah bank pembangunan daerah kena serangan siber dan membatasi layanan digitalnya hampir sepekan.** Bank Kalsel mendeteksi transaksi tidak wajar pada 7 Desember, membatasi mobile banking, QRIS, da |
 | [2026-12-14](2026/12/2026-12-14.md) | 7 – 14 Desember 2026 | **Lima minggu lagi PP 33/2026 berlaku (16 Januari 2027), dan wasitnya belum ada.** Rancangan Perpres lembaga pengawas PDP sudah final dan ada di meja Presiden lewat Setneg, tapi sampai pekan ini belum |
 | [2026-12-07](2026/12/2026-12-07.md) | 30 November – 7 Desember 2026 | **Transfer data pribadi ke luar negeri berjalan tanpa jalur resmi yang lengkap.** Karena lembaga pengawas PDP belum ada, Indonesia belum punya daftar negara yang dianggap setara, sehingga jalur pertam |
 
